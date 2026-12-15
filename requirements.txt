@@ -1,0 +1,9 @@
+# Smart Personal Expense Tracker Dependencies
+#
+# Core application runs entirely on Python Standard Library:
+# - tkinter (GUI)
+# - csv (File storage)
+# - os, sys, datetime (System & Date utilities)
+#
+# Optional visualization dependency:
+matplotlib>=3.7.0
